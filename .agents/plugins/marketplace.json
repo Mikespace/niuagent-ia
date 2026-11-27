@@ -1,0 +1,11 @@
+{
+  "name": "niuagent",
+  "plugins": [
+    {
+      "name": "niuagent-ia",
+      "source": { "source": "local", "path": "./niuagent-ia" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

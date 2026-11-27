@@ -1,0 +1,16 @@
+{
+  "name": "niuagent",
+  "owner": {
+    "name": "NIUAGENT"
+  },
+  "metadata": {
+    "description": "Plugins de NIUAGENT para conectar tu IA a tu cuenta."
+  },
+  "plugins": [
+    {
+      "name": "niuagent-ia",
+      "source": "./niuagent-ia",
+      "description": "Conecta tu IA a NIUAGENT para conciliar pagos."
+    }
+  ]
+}

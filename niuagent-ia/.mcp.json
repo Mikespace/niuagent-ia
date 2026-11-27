@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "niuagent": {
+      "type": "http",
+      "url": "https://www.niuagent.com/api/mcp"
+    }
+  }
+}

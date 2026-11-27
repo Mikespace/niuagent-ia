@@ -1,0 +1,13 @@
+{
+  "name": "niuagent-ia",
+  "version": "1.0.0",
+  "description": "Conecta tu IA a NIUAGENT para conciliar pagos contra el reporte o el portal de tu aseguradora.",
+  "author": {
+    "name": "NIUAGENT"
+  },
+  "homepage": "https://www.niuagent.com",
+  "repository": "https://github.com/Mikespace/niuagent-ia",
+  "license": "MIT",
+  "icon": "./assets/icono.png",
+  "privacyPolicyUrl": "https://www.niuagent.com/legal/aviso-privacidad.html#niuagent-ia"
+}
