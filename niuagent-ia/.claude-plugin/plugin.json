@@ -1,7 +1,16 @@
 {
   "name": "niuagent-ia",
+  "displayName": "NIUAGENT IA",
   "version": "1.0.0",
   "description": "Conecta tu IA a NIUAGENT para conciliar pagos contra el reporte o el portal de tu aseguradora.",
+  "keywords": [
+    "seguros",
+    "agentes de seguros",
+    "cobranza",
+    "conciliación",
+    "crm",
+    "méxico"
+  ],
   "author": {
     "name": "NIUAGENT"
   },
@@ -9,5 +18,8 @@
   "repository": "https://github.com/Mikespace/niuagent-ia",
   "license": "MIT",
   "icon": "./assets/icono.png",
-  "privacyPolicyUrl": "https://www.niuagent.com/legal/aviso-privacidad.html#niuagent-ia"
+  "privacyPolicyUrl": "https://www.niuagent.com/legal/aviso-privacidad.html#niuagent-ia",
+  "termsOfServiceUrl": "https://www.niuagent.com/legal/terminos.html#niuagent-ia",
+  "documentationUrl": "https://www.niuagent.com/ia/",
+  "supportUrl": "mailto:contacto@niuagent.com"
 }
