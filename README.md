@@ -31,7 +31,7 @@ tu código primero.
   cobranza), una guía de conciliación y `registrar_pagos`, que solo marca recibos como pagados con tu confirmación.
 - **Skills** (`niuagent-ia/skills/`): conciliar contra un reporte (Excel, CSV o PDF), contra el portal de tu aseguradora
   y contra el portal de agentes de Seguros Monterrey New York Life.
-- **Ejemplo** (`niuagent-ia/ejemplos/reporte-aseguradora-ejemplo.csv`): un reporte de aseguradora ficticio para probar.
+- **Ejemplo** (`ejemplos/reporte-aseguradora-ejemplo.csv`): un reporte de aseguradora ficticio para probar.
 
 ## English
 
