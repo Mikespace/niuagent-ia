@@ -13,5 +13,13 @@ Instálalo en Claude Code con:
 Necesitas una cuenta de NIUAGENT con plan de pago. Al instalarlo, autentica el conector (`/mcp` → niuagent →
 Authenticate en Claude Code) y pica «Permitir» en NIUAGENT.
 
+## Datos
+
+- **Qué lee de NIUAGENT:** nombre del cliente, pólizas, recibos y notas de póliza. Nunca RFC, CURP, correo ni teléfono.
+- **Qué guarda en NIUAGENT:** solo la fecha y el monto de cada pago que tú apruebas.
+- **Qué sale a otro servicio:** al conciliar contra el portal de tu aseguradora, la IA solo lee el portal. Lo único
+  que escribe ahí es un número de póliza en el buscador del propio portal, cuando un paso lo pide. Los datos de
+  NIUAGENT no se mandan a ningún otro sitio, correo ni formulario.
+
 Guía, datos que ve la IA y soporte: <https://www.niuagent.com/ia/> ·
 [Privacidad](https://www.niuagent.com/legal/aviso-privacidad.html#niuagent-ia) · <contacto@niuagent.com>
