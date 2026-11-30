@@ -15,7 +15,8 @@ Authenticate en Claude Code) y pica «Permitir» en NIUAGENT.
 
 ## Datos
 
-- **Qué lee de NIUAGENT:** nombre del cliente, pólizas, recibos y notas de póliza. Nunca RFC, CURP, correo ni teléfono.
+- **Qué lee de NIUAGENT:** pólizas y recibos, con el nombre del cliente abreviado (primer nombre e iniciales). Nunca
+  el nombre completo, RFC, CURP, correo, teléfono, domicilio, fecha de nacimiento ni notas.
 - **Qué guarda en NIUAGENT:** solo la fecha y el monto de cada pago que tú apruebas.
 - **Qué sale a otro servicio:** al conciliar contra el portal de tu aseguradora, la IA solo lee el portal. Lo único
   que escribe ahí es un número de póliza en el buscador del propio portal, cuando un paso lo pide. Los datos de
