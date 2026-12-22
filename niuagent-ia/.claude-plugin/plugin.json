@@ -1,8 +1,8 @@
 {
   "name": "niuagent-ia",
   "displayName": "NIUAGENT IA",
-  "version": "1.0.1",
-  "description": "Conecta tu IA a NIUAGENT para conciliar pagos contra el reporte o el portal de tu aseguradora.",
+  "version": "1.0.2",
+  "description": "Conecta Claude a NIUAGENT para conciliar pagos: compara tu cobranza con el reporte o el portal de tu aseguradora y marca como pagados los recibos que tú confirmas.",
   "keywords": [
     "seguros",
     "agentes de seguros",

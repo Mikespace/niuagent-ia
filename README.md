@@ -1,6 +1,6 @@
 # NIUAGENT IA
 
-Plugin de [NIUAGENT](https://www.niuagent.com) para **Claude Code** y **Codex**. Conecta tu IA a tu cuenta de NIUAGENT
+Plugin de [NIUAGENT](https://www.niuagent.com) para **Claude**. Conecta tu IA a tu cuenta de NIUAGENT
 para **conciliar pagos**: lee tu cartera y tu cobranza, la compara contra el reporte o el portal de tu aseguradora y deja
 pagados, con su fecha real, los recibos que ya se cobraron. Siempre te enseña la lista antes de marcar.
 
@@ -15,9 +15,9 @@ claude plugin marketplace add Mikespace/niuagent-ia
 claude plugin install niuagent-ia@niuagent
 # luego, dentro de Claude Code: /mcp → niuagent → Authenticate
 
-# Codex
-codex plugin marketplace add Mikespace/niuagent-ia
-# luego, dentro de Codex: /plugins → instalar «NIUAGENT IA»
+# Codex (solo el conector)
+codex mcp add niuagent --url https://www.niuagent.com/api/mcp
+codex mcp login niuagent
 ```
 
 Al autenticar se abre NIUAGENT en tu navegador: pica «Permitir». Si tu cuenta tiene verificación en dos pasos, te pide
@@ -35,7 +35,7 @@ tu código primero.
 
 ## English
 
-NIUAGENT IA is the official NIUAGENT plugin for Claude Code and Codex. It connects your AI assistant to your NIUAGENT
+NIUAGENT IA is the official NIUAGENT plugin for Claude. It connects your AI assistant to your NIUAGENT
 account so it can reconcile insurance premium payments: it reads your policy portfolio and collections, compares them
 against your insurer's payment report or agent portal, shows you the list of receipts that were already paid, and marks
 them as paid in NIUAGENT, with their real payment date, only after you confirm. It never deletes or edits policies. A
