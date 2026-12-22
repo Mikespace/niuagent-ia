@@ -1,6 +1,6 @@
 {
   "name": "niuagent-ia",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Conecta tu IA a NIUAGENT para conciliar pagos contra el reporte o el portal de tu aseguradora.",
   "author": {
     "name": "NIUAGENT"
@@ -16,8 +16,6 @@
     "longDescription": "Lee tu cartera y tu cobranza de NIUAGENT, compárala contra el reporte o el portal de tu aseguradora y deja pagados, con su fecha real, los recibos que ya se cobraron. Siempre te enseña la lista antes de marcar.",
     "developerName": "NIUAGENT",
     "category": "Productivity",
-    "capabilities": [],
-    "composerIcon": "./assets/icono.png",
-    "logo": "./assets/icono.png"
+    "capabilities": []
   }
 }
